@@ -22,11 +22,26 @@ Content surveillance can also be performed using USB charging cables built into 
 # Management Software
 All of this data gathered from asset transactions is only useful if it is presented in a clear and concise way. Asset management software pulls all of that data together into an easy-to-read dashboard. These management portals are also where you can customize and view user and transaction reports, which can be useful in regulatory compliance.
 
-# Many Possible Applications
+Many Possible Applications
+Securing knives in airports is just one of the many customized uses for smart lockers. You can take a look at our Best Practices for Physical Asset Management guide for complete details, but here are some of the storage solutions we’ve developed. This range of uses illustrates just how flexible smart locker technology can be.
 1. Physical Mobile Device Management
+Many businesses rely on staff using expensive portable electronics in hectic environments, such as workers using handheld scanners for inventory management in distribution warehouses. As those devices are misplaced or lost, productivity drops. If those devices get damaged, replacement costs can add up.
+
+Real Time Networks has deployed smart lockers with content surveillance to improve handheld scanner management in warehouses and distribution centers. Losses are cut and dedicated maintenance lockers speed the return to service of damaged equipment.
+
 2. Evidence Management
+Law enforcement agencies have traditionally spent a lot of effort managing forensic evidence in their custody. Often, dedicated evidence managers are tasked with watching over evidence lockers, collecting chain of custody forms, and ensuring evidence is available for detectives and court dates.
+
+Smart lockers can automatically handle chain of custody tasks. They also function 24 hours a day, so evidence can be tracked across all shifts, not just the first shifts when evidence managers normally work. Refrigerated locker modules are also available for safely storing biological evidence.
+
 3. Regulatory Compliance
+Your regulatory burden doesn’t have to be as unique as airport knife tracking for smart lockers to be the right solution. The reporting features in RTNHub are able to pull transaction and user data into a wide variety of report formats. No matter what your regulatory demand is, smart lockers offer a way to track and record assets in order to keep you in compliance.
+
 4. Kit Component Checks
+Content surveillance using passive RFID tags is accurate enough that multiple items can be tagged and scanned per locker, even through hard plastic carrying cases. This makes kit component checks for things like EMT medicine bags easy to automate in a smart locker.
+
 5. Parcel Protection
+There is a growing demand for retail pickup services, and many businesses are leaning on smart storage and distribution systems as a means to meet it.
+
 
 source :https://www.realtimenetworks.com/blog/what-is-a-smart-locker

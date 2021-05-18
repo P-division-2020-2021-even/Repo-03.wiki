@@ -1,0 +1,2 @@
+Design a smart locker which can keep the valuables stored in it safe and secure. The machine should be encrypted with biometric and pin code for safety and 
+should be able to sent a text to the user and ring a alarm if a breach is detected. It should be able to store info of at least three users and should be completed within the budget of 3-4 thousand. (tracking of the valuable kept inside is optional)

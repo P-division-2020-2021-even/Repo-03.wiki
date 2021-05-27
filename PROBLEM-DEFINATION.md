@@ -1,10 +1,10 @@
-## Design Team Information 
+## DESIGN TEAM INFORMATION
 * **Need statement:** Design a user friendly and efficient smart locker to store valuables.
 * **Designers:** Srishti Saurav, Mohit Gumber, Harshit Digara, Rishabh Chowdary
 * **Clients:** KLE Technological University
 * **Users:** General public
 
-| S. N | Questions | Answers | Objectives | Constraints | Functions
+| S. N | QUESTIONS | ANSWERS | OBJECTIVES | CONSTRAINTS | FUNCTIONS
 | :-: | :-: | :-: | :-: | :-: | :-: |  
 |1 | What is the budget of the product? | Rs. 3000-4000	||	x|	
 |2 | What should be the size of the product? | 2*2*2 Ft|	|	x|	
@@ -48,7 +48,6 @@
 
 ## FUNCTIONS
 
+## PROBLEM STATEMENT: 
 
-### PROBLEM STATEMENT: 
-
-Design a stable, pin encrypted, wirelessly controlled, user friendly smart locker that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts and is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).
+Design a stable, pin encrypted, wirelessly controlled, user friendly smart locker that should be within a budget of 3000-4000 rupees, should be of size 2ft * 2ft * 2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts and is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).

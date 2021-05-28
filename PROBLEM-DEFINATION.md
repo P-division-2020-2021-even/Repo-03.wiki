@@ -40,6 +40,9 @@ Identify Client's Objectives
 |3|Wireless control|
 |4|User friendly|
 
+### PROBLEM STATEMENT 1.1
+Design a stable, pin encrypted, wirelessly controlled, user friendly smart locker.
+
 
 # # FINAL STATEMENT
 

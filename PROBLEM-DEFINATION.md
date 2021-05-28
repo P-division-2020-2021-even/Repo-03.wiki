@@ -28,6 +28,11 @@
 |19|Should it indicate the user of Processes|YES| function|
 |20|Time of lockdown after 3 wrong attempts |5 minutes| function|
 
+Identify Client's Objectives
+-Identified Objectives:-
+|||
+|||
+|||
 
 # # FINAL STATEMENT
 

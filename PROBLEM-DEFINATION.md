@@ -21,6 +21,13 @@
 |12|Can the locker be water resistant?|YES| Function|
 |13|Should the locker be of a specific color?|NO| Function|
 |14|Should have a lighting feature?|YES| Function|
+|15|How many chambers should be there? |2| Constraint|
+|16|How many wrong attempts can user make? |3| Constraint|
+|17|Should the locker be opaque/transaparent?|opaque| Constraint|
+|18|Should there be a display screen?|opaque| Constraint|
+|19|Should it indicate the user of Processes|YES| function|
+|20|Time of lockdown after 3 wrong attempts |5 minutes| function|
+
 
 
 

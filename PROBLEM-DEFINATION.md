@@ -8,7 +8,7 @@
 |Sl.no| Questions| Answers| Objective/Function/Constraint|
 |-----|----------|--------|------------------------------|
 |01|What is the budget of the product?|Rs. 3 thousand- 4 thousand| Constraint|
-|02|What should be the size of the product?|2*2*2 ft| Constraint|
+|02|What should be the size of the product?|2x2x2 ft| Constraint|
 |03|Does the locker need any constant power supply?|Yes, it will be battery operated. |Function|
 |04|What is the strength of material of the locker?|Reliable| objective|
 |05|Should the machine be user friendly?|YES| Objective|

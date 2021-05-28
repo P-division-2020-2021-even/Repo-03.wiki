@@ -45,8 +45,16 @@ Design a stable, pin encrypted, wirelessly controlled, user friendly smart locke
 
 Identify Constraints
 -Identified Constraints:-
+|S NO.|CONSTRAINT|
+|-----|----------|
+|1|Budget: 3000-4000|
+|2|Size: 2ft *2ft*2ft|
+|3|Chambers: 2 (storage)|
+|4|Opaque|
+|5|3 wrong attempts|
 
-
+### PROBLEM STATEMENT 1.2
+Design a smart locker  that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts.
 
 # # FINAL STATEMENT
 

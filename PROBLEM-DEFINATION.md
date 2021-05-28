@@ -54,7 +54,7 @@ Identify Constraints
 |5|3 wrong attempts|
 
 ### PROBLEM STATEMENT 1.2
-Design a smart locker  that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts.
+Design a smart locker  that should be within a budget of 3000-4000 rupees, should be of size 2ftX2ftX2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts.
 
 # # FINAL STATEMENT
 

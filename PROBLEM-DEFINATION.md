@@ -3,3 +3,25 @@
 * **Designers:** Srishti Saurav, Mohit Gumber, Harshit Digara, Rishabh Chowdary
 * **Clients:** KLE Technological University
 * **Users:** General public
+## 1.1 Question and answer
+                     Table 1: Questions and answers
+|Sl.no| Questions| Answers| Objective/Function/Constraint|
+|-----|----------|--------|------------------------------|
+|01|What is the budget of the product?|Rs. 3 thousand- 4 thousand| Constraint|
+|02|What should be the size of the product?|2*2*2 ft| Constraint|
+|03|Does the locker need any constant power supply?|Yes, it will be battery operated. |Function|
+|04|What is the strength of material of the locker?|Reliable| objective|
+|05|Should the machine be user friendly?|YES| Objective|
+|06|The encryption type of the locker?|PIN(primary)| Objective|
+|07|What is the protocol if a breach is detected?|alarm| Function|
+|08|Is the locker going to be fixed in a place?|portable.| objective|
+|09|Does it offer Wireless control?|YES| objective|
+|10|User should get Indication of battery low|YES| objective|
+|11|What should be primary purpose of the locker|Storing valuables| objective|
+|12|Can the locker be water resistant?|YES| Function|
+|13|Should the locker be of a specific color?|NO| Function|
+|14|Should have a lighting feature?|YES| Function|
+
+
+
+

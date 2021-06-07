@@ -17,5 +17,9 @@
 
 
  ## B. Function tree
+![lll](https://user-images.githubusercontent.com/59062248/121081350-3b905c00-c7fa-11eb-814a-2a73eae754c4.jpg)
+
+
+
  ## C. Morphological chart
  ## D. Generated concepts

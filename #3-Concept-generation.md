@@ -1,5 +1,5 @@
  ## A. List of functions
-#1Function identification
+### #1 Function identification
 
 |Functions from User Perspective|Functions from Designer Perspective|
 |:-|-:|

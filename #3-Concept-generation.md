@@ -22,4 +22,13 @@
 
 
  ## C. Morphological chart
+|SUBFUNCTION|MEANS-1|MEANS-2|MEANS-3|MEANS-4|
+|:-|:-:|:-:|:-:|-:|
+||||
+||||
+||||
+||||
+||||
+
+
  ## D. Generated concepts

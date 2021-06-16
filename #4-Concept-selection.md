@@ -19,9 +19,9 @@
 |4|Cost|7|+|++|Datum|-|
 |5|Portability|8|0|0|Datum|0|
 |6|Use of standard parts|8|+|+|Datum|+|
-||Score (+)||51|36|0|16|
-||Score (-)||-8|-8|0|-29|
-||Total||43|28|0|-13|
+||Score (+)||43|36|0|24|
+||Score (-)||-8|-8|0|-21|
+||Total||35|28|0|3|
 
 
 ## C. Justification for assigning weights

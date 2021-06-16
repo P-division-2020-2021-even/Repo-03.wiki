@@ -13,13 +13,8 @@
 ![lll](https://user-images.githubusercontent.com/59062248/121081350-3b905c00-c7fa-11eb-814a-2a73eae754c4.jpg)
 
  ## C. Morphological chart
-|SUBFUNCTION|MEANS-1|MEANS-2|MEANS-3|MEANS-4|
-|:-|:-:|:-:|:-:|-:|
-||||
-||||
-||||
-||||
-||||
+
+![image](https://user-images.githubusercontent.com/59062248/122195948-6b072e80-ceb4-11eb-9187-d6e463423af7.png)
 
  ## D. Generated concepts
 ***

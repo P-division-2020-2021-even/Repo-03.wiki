@@ -4,10 +4,10 @@
 |:-:|:-:|:-:|
 |1|Safety|9|
 |2|Ease of use|8|
-|6|Maintenance|5|
-|5|Cost|7|
-|4|Use of standard parts|8|
-|3|Portability|8|
+|3|Maintenance|5|
+|4|Cost|7|
+|5|Use of standard parts|8|
+|6|Portability|8|
 
 ## B. Pugh chart
 
@@ -39,7 +39,7 @@
 |2|Safety|9|Single authentication|
 ||Ease of use|-8|PIN Setup|
 ||Portability|0|Same as reference|
-||Use of standard parts|8|Speaker and keypad|
+||Use of standard parts|8|Speaker and keypad     |
 ||Cost|14|Cheaper|
 ||Maintenance|5|Low maintenance|
 
@@ -67,7 +67,6 @@
       ### Srishti saurav
 ![image](https://user-images.githubusercontent.com/59062248/122197107-7c9d0600-ceb5-11eb-9a84-74ff913ede0d.png)
 
-
-## E. Product architecture 
+ 
 
 

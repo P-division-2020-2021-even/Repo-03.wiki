@@ -27,10 +27,15 @@
 ## C. Justification for assigning weights
 |Design Number|Objective|Score Allocated|Justification For The Score|
 |:-:|:-:|:-:|:-:|
-|1|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|18<br/>-8<br/>16<br/>8<br/>7<br/>5|Double security Bluetooth as well as keypad <br/> User has to connect through phone causing complications sometimes<br/><br/><br/><br/>|
+|1|Safety|18|-Ease of use|Portability|Use of standard parts|Cost|Mantaince|
+18<br/>-8<br/>16<br/>8<br/>7<br/>5|Double security Bluetooth as well as keypad <br/> User has to connect through phone causing complications sometimes<br/><br/><br/><br/>|
+
+|Design Number|Objective|Score Allocated|Justification For The Score|
+|:-:|:-:|:-:|:-:|
 |2|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|9<br/>-8<br/>8<br/>8<br/>14<br/>5|<br/><br/><br/><br/><br/>|
 |3|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|0<br/>0<br/>0<br/>0<br/>0<br/>0|NA<br/>NA<br/>NA<br/>NA<br/>NA<br/>NA|
 |4|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|-9<br/>16<br/>-8<br/>8<br/>-7<br/>-5|<br/><br/><br/><br/><br/>|
+
 ## D. Selected design
       ### Srishti saurav
 ![image](https://user-images.githubusercontent.com/59062248/122197107-7c9d0600-ceb5-11eb-9a84-74ff913ede0d.png)

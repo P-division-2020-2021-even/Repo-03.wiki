@@ -23,7 +23,7 @@
 ## C. Justification for assigning weights
 |Design Number|Objective|Score Allocated|Justification For The Score|
 |:-:|:-:|:-:|:-:|
-|1|Safety<br\>Ease of use Portability Use of standard parts Cost|||
+|1|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost|||
 |2|Safety<br\>Ease of use Portability Use of standard parts Cost|||
 |3|Safety<br\>Ease of use Portability Use of standard parts Cost|||
 |4|Safety<br\>Ease of use Portability Use of standard parts Cost|||

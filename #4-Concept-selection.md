@@ -29,6 +29,9 @@
 |4|Safety<br\>Ease of use Portability Use of standard parts Cost|||
 
 ## D. Selected design
+      ### Srishti saurav
+![image](https://user-images.githubusercontent.com/59062248/122197107-7c9d0600-ceb5-11eb-9a84-74ff913ede0d.png)
+
 
 ## E. Product architecture 
 

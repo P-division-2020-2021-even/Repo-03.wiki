@@ -19,7 +19,6 @@
 |5|Cost|7|+|++|Datum|-|
 |3|Portability|8|++|+|Datum|-|
 |4|Use of standard parts|8|+|+|Datum|+|
-
 ||Score (+)||54|44|0|24|
 ||Score (-)||-8|-8|0|-29|
 ||Total||46|36|0|-5|
@@ -28,10 +27,10 @@
 ## C. Justification for assigning weights
 |Design Number|Objective|Score Allocated|Justification For The Score|
 |:-:|:-:|:-:|:-:|
-|1|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost|||
-|2|Safety<br\>Ease of use<br\>Portability<br\>Use of standard parts<br\>Cost|||
-|3|Safety<br\>Ease of use<br\>Portability<br\>Use of standard parts<br\>Cost|||
-|4|Safety<br\>Ease of use<br\>Portability<br\>Use of standard parts<br\>Cost|||
+|1|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|18<br/>-8<br/>16<br/>8<br/>7<br/>5||
+|2|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|9<br/>-8<br/>8<br/>8<br/>14<br/>5||
+|3|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|0<br/>0<br/>0<br/>0<br/>0<br/>0|NA<br/>NA<br/>NA<br/>NA<br/>NA<br/>NA|
+|4|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost<br/>Mantaince|-9<br/>16<br/>-8<br/>8<br/>-7<br/>-5||
 
 ## D. Selected design
       ### Srishti saurav

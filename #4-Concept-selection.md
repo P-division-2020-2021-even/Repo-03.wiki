@@ -4,29 +4,34 @@
 |:-:|:-:|:-:|
 |1|Safety|9|
 |2|Ease of use|8|
-|3|Portability|8|
-|4|Use of standard parts|8|
+|6|Maintenance|5|
 |5|Cost|7|
+|4|Use of standard parts|8|
+|3|Portability|8|
 
 ## B. Pugh chart
 
 |S.N.|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|1|Safety||Datum||||
-|2|Ease of use||Datum||||
-|3|Portability||Datum||||
-|4|Use of standard parts||Datum||||
-|5|Cost||Datum||||
-||Score (+)|||||
-||Score (-)|||||
+|1|Safety|9|++|+|Datum|-|
+|2|Ease of use|8|-|-|Datum|++|
+|6|Maintenance|5|+|+|Datum|-|
+|5|Cost|7|+|++|Datum|-|
+|3|Portability|8|++|+|Datum|-|
+|4|Use of standard parts|8|+|+|Datum|+|
+
+||Score (+)||54|44|0|24|
+||Score (-)||-8|-8|0|-29|
+||Total||46|36|0|-5|
+
 
 ## C. Justification for assigning weights
 |Design Number|Objective|Score Allocated|Justification For The Score|
 |:-:|:-:|:-:|:-:|
 |1|Safety<br/>Ease of use<br/>Portability<br/> Use of standard parts<br/>Cost|||
-|2|Safety<br\>Ease of use Portability Use of standard parts Cost|||
-|3|Safety<br\>Ease of use Portability Use of standard parts Cost|||
-|4|Safety<br\>Ease of use Portability Use of standard parts Cost|||
+|2|Safety<br\>Ease of use<br\>Portability<br\>Use of standard parts<br\>Cost|||
+|3|Safety<br\>Ease of use<br\>Portability<br\>Use of standard parts<br\>Cost|||
+|4|Safety<br\>Ease of use<br\>Portability<br\>Use of standard parts<br\>Cost|||
 
 ## D. Selected design
       ### Srishti saurav

@@ -1,4 +1,34 @@
-## A. Pugh chart
-## B. Justifications
-## C. Selected design 
-## D. Product architecture 
+## A. Assigning weights to objectives
+
+|S.N.|Design Objective|Weights|
+|:-:|:-:|:-:|
+|1|Safety||
+|2|Ease of use||
+|3|Portability||
+|4|Use of standard parts||
+|5|Cost||
+
+## B. Pugh chart
+
+|S.N.|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|1|Safety||Datum||||
+|2|Ease of use||Datum||||
+|3|Portability||Datum||||
+|4|Use of standard parts||Datum||||
+|5|Cost||Datum||||
+||Score (+)|||||
+||Score (-)|||||
+
+## C. Justification for assigning weights
+|Design Number|Objective|Score Allocated|Justification For The Score|
+|:-:|:-:|:-:|:-:|
+|1|Safety<br\>Ease of use Portability Use of standard parts Cost|||
+|2|Safety<br\>Ease of use Portability Use of standard parts Cost|||
+|3|Safety<br\>Ease of use Portability Use of standard parts Cost|||
+|4|Safety<br\>Ease of use Portability Use of standard parts Cost|||
+
+## D. Selected design
+
+## E. Product architecture 
+

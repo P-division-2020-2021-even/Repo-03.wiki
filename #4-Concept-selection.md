@@ -2,11 +2,11 @@
 
 |S.N.|Design Objective|Weights|
 |:-:|:-:|:-:|
-|1|Safety||
-|2|Ease of use||
-|3|Portability||
-|4|Use of standard parts||
-|5|Cost||
+|1|Safety|9|
+|2|Ease of use|8|
+|3|Portability|8|
+|4|Use of standard parts|8|
+|5|Cost|7|
 
 ## B. Pugh chart
 

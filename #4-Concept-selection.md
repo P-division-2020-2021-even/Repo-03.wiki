@@ -58,9 +58,37 @@
 
 
 ## D. Selected design
-      ### Srishti saurav
+###    Srishti saurav
 ![image](https://user-images.githubusercontent.com/59062248/122197107-7c9d0600-ceb5-11eb-9a84-74ff913ede0d.png)
 
- 
+
+## F. FUNCTION CLUSTERING
+
+![mo](https://user-images.githubusercontent.com/59062248/122341985-b592b480-cf61-11eb-92b1-e2b667df5924.jpg)
 
 
+## G. SUBSYSTEM LIST
+|S.NO.|SUBSYSTEMS|
+|:-:|:-:|
+|1|LOCKING AND UNLOCKING|
+|2|INDICATIONS AND READING|
+|3|STORAGE|
+
+## H. INTERATION BETWEEN SUBSYSTEMS
+|LOCKING AND UNLOCKING|INDICATIONS AND READING|STORAGE|
+|:-:|:-:|:-:|
+|Energy Interaction|YES|NO|
+|Material Interaction|YES|YES|
+|Data Interaction|YES|NO|	
+
+|INDICATIONS AND READING|STORAGE|LOCKING AND UNLOCKING|
+|:-:|:-:|:-:|
+|Energy Interaction|NO|YES|
+|Material Interaction|YES|YES|
+|Data Interaction|NO|YES|	
+
+|STORAGE|INDICATIONS AND READING|LOCKING AND UNLOCKING|
+|:-:|:-:|:-:|
+|Energy Interaction|NO|YES|
+|Material Interaction|YES|YES|
+|Data Interaction|NO|NO|	

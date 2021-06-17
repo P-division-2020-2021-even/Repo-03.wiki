@@ -20,13 +20,13 @@
 |10|User should get Indication of battery low|YES| OBJECTIVE|
 |11|What should be primary purpose of the locker|Storing valuables| OBJECTIVE|
 |12|Can the locker be water resistant?|YES| FUNCTION|
-|14|Should have a lighting feature?|YES| FUNCTION|
-|15|How many chambers should be there? |1/2| CONSTRAINT|
-|16|How many wrong attempts can user make? |3| CONSTRAINT|
-|17|Should the locker be opaque/transaparent?|opaque| CONSTRAINT|
-|18|Should there be a display screen?|YES|FUNCTION|
-|19|Should it indicate the user of Processes|YES| FUNCTION|
-|20|Time of lockdown after 3 wrong attempts |5 minutes| FUNCTION|
+|13|Should have a lighting feature?|YES| FUNCTION|
+|14|How many chambers should be there? |1/2| CONSTRAINT|
+|15|How many wrong attempts can user make? |3| CONSTRAINT|
+|16|Should the locker be opaque/transaparent?|opaque| CONSTRAINT|
+|17|Should there be a display screen?|YES|FUNCTION|
+|18|Should it indicate the user of Processes|YES| FUNCTION|
+|19|Time of lockdown after 3 wrong attempts |5 minutes| FUNCTION|
 
 ## CLIENT'S OBJECTIVES
 

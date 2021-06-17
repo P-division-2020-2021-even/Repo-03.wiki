@@ -3,7 +3,7 @@
 
 |**Functions from _User_ Perspective**|**Functions from _Designer_ Perspective**|
 |:-:|:-:|
-|Indication of function|PIN setup/input<br/> Security breach<br/> Switching the device on/off<br/> Battery life indicated<br/> Display screen|
+|Indication of function|PIN setup/input<br/> Security breach<br/> Switching the device on/off<br/> Battery life indicated<br/> Display screen<br/>Instruction for user|
 |Automatic locking| Unlocking system required|
 |Storage for valuables|2 compartments|
 |Protection of locker|Water resistant coating|

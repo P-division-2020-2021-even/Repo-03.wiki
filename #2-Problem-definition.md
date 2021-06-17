@@ -14,18 +14,17 @@
 |04|What is the strength of material of the locker?|Reliable| OBJECTIVE|
 |05|Should the machine be user friendly?|YES| OBJECTIVE|
 |06|The encryption type of the locker?|PIN(primary)| OBJECTIVE|
-|07|What is the protocol if a breach is detected?|alarm| FUNCTION|
-|08|Is the locker going to be fixed in a place?|portable.| OBJECTIVE|
+|07|What is the protocol if a breach is detected?|Indication| FUNCTION|
+|08|Is the locker going to be fixed in a place?|portable| OBJECTIVE|
 |09|Does it offer Wireless control?|YES| OBJECTIVE|
 |10|User should get Indication of battery low|YES| OBJECTIVE|
 |11|What should be primary purpose of the locker|Storing valuables| OBJECTIVE|
 |12|Can the locker be water resistant?|YES| FUNCTION|
-|13|Should the locker be of a specific color?|NO| FUNCTION|
 |14|Should have a lighting feature?|YES| FUNCTION|
-|15|How many chambers should be there? |2| CONSTRAINT|
+|15|How many chambers should be there? |1/2| CONSTRAINT|
 |16|How many wrong attempts can user make? |3| CONSTRAINT|
 |17|Should the locker be opaque/transaparent?|opaque| CONSTRAINT|
-|18|Should there be a display screen?|opaque| CONSTRAINT|
+|18|Should there be a display screen?|YES|FUNCTION|
 |19|Should it indicate the user of Processes|YES| FUNCTION|
 |20|Time of lockdown after 3 wrong attempts |5 minutes| FUNCTION|
 
@@ -34,7 +33,7 @@
 |S. N.|OBJECTIVE|
 |:-:|:-|
 |1|Stable|
-|2|PIN encryption|
+|2|encryption|
 |3|Wireless control|
 |4|User friendly|
 
@@ -70,7 +69,7 @@
 
 ## **FINAL STATEMENT**
 
-*Design a stable, pin encrypted, wirelessly controlled, user friendly smart locker that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts and is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).*
+*Design a stable, encrypted, wirelessly controlled, user friendly smart locker that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts and is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).*
 
 
 

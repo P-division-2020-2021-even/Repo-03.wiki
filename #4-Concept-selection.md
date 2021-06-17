@@ -6,7 +6,7 @@
 |2|Ease of use|8|
 |3|Water resistance|5|
 |4|Cost|7|
-|5|Use of standard parts|8|
+|5|Indication of functions|8|
 
 ## B. Pugh chart
 
@@ -16,7 +16,7 @@
 |2|Ease of use|8|-|-|Datum|++|
 |3|Water resistance|5|++|-|Datum|-|
 |4|Cost|7|+|++|Datum|-|
-|5|Use of standard parts|8|+|+|Datum|+|
+|5|Indication of functions|8|+|+|Datum|+|
 ||Score (+)||43|31|0|24|
 ||Score (-)||-8|-13|0|-21|
 ||Total||35|18|0|3|
@@ -27,7 +27,7 @@
 |:-:|:-:|:-:|:-:|
 |1|security|18|Double security|
 ||Ease of use|-8|Complexity due to bluetooth connection|
-||Use of standard parts|8|Digital display and bluetooth|
+||Indication of functions|8|Digital display and bluetooth|
 ||Cost|7|Cheaper|
 ||Water resistance|10|Si coating|
 
@@ -35,7 +35,7 @@
 |:-:|:-:|:-:|:-:|
 |2|security|9|Single authentication|
 ||Ease of use|-8|PIN Setup|
-||Use of standard parts|8|Speaker and keypad|
+||Indication of functions|8|Speaker and keypad|
 ||Cost|14|Cheaper|
 ||Water resistance|-5|normal lamination|
 
@@ -43,7 +43,7 @@
 |:-:|:-:|:-:|:-:|
 |3|security|0|N/A|
 ||Ease of use|0|N/A|
-||Use of standard parts|0|N/A|
+||Indication of functions|0|N/A|
 ||Cost|0|N/A|
 ||Water resistance|0|N/A|
 
@@ -51,7 +51,7 @@
 |:-:|:-:|:-:|:-:|
 |4|security|-9|Theft of RFID card|
 ||Ease of use|16|Simple lock|
-||Use of standard parts|8|RFID card and vibration sensor|
+||Indication of functions|8|RFID card and vibration sensor|
 ||Cost|-7|Expensive|
 ||Water resistance|-5|normal lamination|
 

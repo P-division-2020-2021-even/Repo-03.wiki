@@ -19,7 +19,7 @@
  ## D. **Generated Concepts**
 ## *Srishti Saurav* - 01FE20BCS291
 
-![image](https://user-images.githubusercontent.com/59062248/122197107-7c9d0600-ceb5-11eb-9a84-74ff913ede0d.png)
+![image](https://user-images.githubusercontent.com/59062248/122562835-1f45b800-d061-11eb-88c0-c5bb707b999a.png)
 
 ## *Mohit Gumber* - 01FE20BCS304
 

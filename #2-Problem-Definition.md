@@ -28,9 +28,9 @@
 |18|Should it indicate the user of Processes|YES| FUNCTION|
 |19|Time of lockdown after 3 wrong attempts |5 minutes| FUNCTION|
 
-## CLIENT'S OBJECTIVES
+## **CLIENT'S OBJECTIVES**
 
-|S. N.|OBJECTIVE|
+|**S. N.**|**OBJECTIVE**|
 |:-:|:-|
 |1|Stable|
 |2|encryption|
@@ -53,7 +53,7 @@
 ## **PROBLEM STATEMENT 2**
 *Design a smart locker  that should be within a budget of 3000-4000 rupees, should be of size 2ftX2ftX2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts.*
 
-## CLIENT'S FUNCTIONS
+## **CLIENT'S FUNCTIONS**
 | **S. N.** | **CONSTRAINT** |
 |:-:|:-|
 1|Battery operated

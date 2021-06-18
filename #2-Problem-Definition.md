@@ -58,11 +58,10 @@
 |:-:|:-|
 1|Battery operated
 2|Indication of function
-3|Automatic locking
-4|Storage for valuables
-5|Water resistant coating
-6|Display screen
-7|Lockdown period after breach: 5 min
+3|Storage for valuables
+4|Water resistant coating
+5|Display screen
+6|Lockdown period after breach: 5 min
 
 ## **PROBLEM STATEMENT 3**
 *Design  a smart locker that is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).*

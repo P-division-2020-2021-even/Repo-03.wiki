@@ -1,4 +1,6 @@
 ##  **WHAT ARE SMART LOCKERS**
+![](https://rukminim1.flixcart.com/image/416/416/k2c6rgw0/safe-locker/k/s/k/locker-101-rajdhani-original-imafhppzy5cmnrht.jpeg?q=70)
+
 Smart locker systems are secure storage and distribution systems with that type of computer and sensor network built in. They can adjust on the fly which assets are available for sign-out, flag assets in need of repair, and alert you to irregularities in sign-out patterns.
 
 ## **Core Components of Smart Lockers**

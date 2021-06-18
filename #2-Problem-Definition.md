@@ -25,8 +25,9 @@
 |15|How many wrong attempts can user make? |3| CONSTRAINT|
 |16|Should the locker be opaque/transaparent?|opaque| CONSTRAINT|
 |17|Should there be a display screen?|YES|FUNCTION|
-|18|Should it indicate the user of Processes|YES| FUNCTION|
-|19|Time of lockdown after 3 wrong attempts |5 minutes| FUNCTION|
+|18|Will it have a semi-automatic door opening/closing?|YES|FUNCTION|
+|19|Should it indicate the user of Processes|YES| FUNCTION|
+|20|Time of lockdown after 3 wrong attempts |5 minutes| FUNCTION|
 
 ## **CLIENT'S OBJECTIVES**
 
@@ -62,13 +63,14 @@
 4|Water resistant coating
 5|Display screen
 6|Lockdown period after breach: 5 min
+7|Semi-automatic door
 
 ## **PROBLEM STATEMENT 3**
-*Design  a smart locker that is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).*
+*Design  a smart locker that is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen, a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts) along with a semi-automatic door.*
 
 ## **FINAL STATEMENT**
 
-*Design a stable, encrypted, wirelessly controlled, user friendly smart locker that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts and is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen and a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts).*
+*Design a stable, encrypted, wirelessly controlled, user friendly smart locker that should be within a budget of 3000-4000 rupees, should be of size 2ft*2ft*2ft, should have 2 chambers for storage, should be opaque on the outside and should allow three wrong attempts and is battery operated, indicates its functions, has automatic locking, is used for storing valuables, has water resistant coating, a display screen, a lockdown period of 5 min after a breach is detected (i.e. 3 wrong attempts) along with a semi automatic door.*
 
 
 

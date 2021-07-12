@@ -25,6 +25,7 @@
 ### Locking System
 
 ### Indication and Reading
+![Screenshot (541)](https://user-images.githubusercontent.com/80645782/125251860-6304a800-e315-11eb-98e7-6605e2d0132a.png)
 
 ### Storage
 ![Screenshot (540)](https://user-images.githubusercontent.com/80645782/125251724-3ea8cb80-e315-11eb-9475-2418a4cda82a.png)

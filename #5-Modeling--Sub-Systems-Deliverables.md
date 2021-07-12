@@ -6,6 +6,7 @@
 ### Indication and Reading
 ![Screenshot (537)](https://user-images.githubusercontent.com/80645782/125252251-c4c51200-e315-11eb-9b91-c5b0a698f521.png)
 ![Screenshot (535)](https://user-images.githubusercontent.com/80645782/125252581-28e7d600-e316-11eb-88cc-ab5c1bf175ac.png)
+![Screenshot (534)](https://user-images.githubusercontent.com/80645782/125252703-4ae15880-e316-11eb-8b2c-8aa16a1cec6c.png)
 
 ### Storage
 ![image](https://user-images.githubusercontent.com/59062248/125250288-b0801580-e313-11eb-801e-99c653c50f59.png)

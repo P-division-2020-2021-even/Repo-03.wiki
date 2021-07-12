@@ -9,6 +9,7 @@
  
 ## 2. Sub System Wise Flow Chart
 ### Locking System
+![Screenshot (547)](https://user-images.githubusercontent.com/80645782/125250977-75caad00-e314-11eb-9b14-8eab0bbcf8c4.png)
 
 ### Indication and Reading
 

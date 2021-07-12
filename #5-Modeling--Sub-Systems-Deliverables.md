@@ -3,6 +3,7 @@
 ![Screenshot (537)](https://user-images.githubusercontent.com/80645782/125252251-c4c51200-e315-11eb-9b91-c5b0a698f521.png)
 ![Screenshot (536)](https://user-images.githubusercontent.com/80645782/125252407-f807a100-e315-11eb-98e1-ef5b86477c47.png)
 ![Screenshot (532)](https://user-images.githubusercontent.com/80645782/125252862-77957000-e316-11eb-905e-055bbab855e3.png)
+![Screenshot (531)](https://user-images.githubusercontent.com/80645782/125253019-96940200-e316-11eb-98d1-e4b58a40d343.png)
 
 
 ### Indication and Reading

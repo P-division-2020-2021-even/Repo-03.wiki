@@ -1,6 +1,7 @@
 ## 1. Sub System Wise 3D Modeling 
 ### Locking System
 ![Screenshot (537)](https://user-images.githubusercontent.com/80645782/125252251-c4c51200-e315-11eb-9b91-c5b0a698f521.png)
+![Screenshot (536)](https://user-images.githubusercontent.com/80645782/125252407-f807a100-e315-11eb-98e1-ef5b86477c47.png)
 
 ### Indication and Reading
 ![Screenshot (537)](https://user-images.githubusercontent.com/80645782/125252251-c4c51200-e315-11eb-9b91-c5b0a698f521.png)

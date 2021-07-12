@@ -27,3 +27,4 @@
 ### Indication and Reading
 
 ### Storage
+![Screenshot (540)](https://user-images.githubusercontent.com/80645782/125251724-3ea8cb80-e315-11eb-9475-2418a4cda82a.png)

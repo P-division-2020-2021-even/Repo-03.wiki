@@ -16,6 +16,7 @@
 
 ## 3. Sub System Wise Circuit Diagram
 ### Locking System
+![locking](https://user-images.githubusercontent.com/80645782/125251376-db1e9e00-e314-11eb-91ef-8a1666391c18.png)
 
 ### Indication and Reading
 ![indication](https://user-images.githubusercontent.com/80645782/125251255-bfb39300-e314-11eb-8f77-34701728347a.png)

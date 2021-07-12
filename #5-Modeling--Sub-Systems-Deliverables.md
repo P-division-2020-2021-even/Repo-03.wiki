@@ -18,6 +18,7 @@
 ### Locking System
 
 ### Indication and Reading
+![indication](https://user-images.githubusercontent.com/80645782/125251255-bfb39300-e314-11eb-8f77-34701728347a.png)
 
 ## 4. Sub System Wise BOM
 ### Locking System

@@ -4,6 +4,8 @@
 ### Indication and Reading
 
 ### Storage
+![image](https://user-images.githubusercontent.com/59062248/125250288-b0801580-e313-11eb-801e-99c653c50f59.png)
+
  
 ## 2. Sub System Wise Flow Chart
 ### Locking System

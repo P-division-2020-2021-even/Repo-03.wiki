@@ -23,6 +23,7 @@
 
 ## 4. Sub System Wise BOM
 ### Locking System
+![Screenshot (543)](https://user-images.githubusercontent.com/80645782/125251966-7b74c280-e315-11eb-9ca9-5f80fea2a367.png)
 
 ### Indication and Reading
 ![Screenshot (541)](https://user-images.githubusercontent.com/80645782/125251860-6304a800-e315-11eb-98e7-6605e2d0132a.png)
